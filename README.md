@@ -2,6 +2,10 @@
 
 I build small APIs for developers who need to check messy data before importing it.
 
+**[Open Parser Lab](https://logan-parser-lab.pages.dev/)** · Compare six sample results without a key.
+
+[Check an X12 invoice](https://logan-parser-lab.pages.dev/#ordertally) · [Estimate shipping weight](https://logan-parser-lab.pages.dev/#parcelfold) · [Review duplicate contacts](https://logan-parser-lab.pages.dev/#cardsift)
+
 [Try seven examples in Python and JavaScript](https://github.com/Luanpham1223/rapidapi-parser-examples) · No key needed for offline mode.
 
 ## What I work on
