@@ -2,9 +2,11 @@
 
 I build small APIs for developers who need to check messy data before importing it.
 
-**[Open Parser Lab](https://logan-parser-lab.pages.dev/)** · Compare six sample results without a key.
+**[Open Parser Lab](https://logan-parser-lab.pages.dev/)** · Compare 14 saved results across seven APIs without a key.
 
 [Check an X12 invoice](https://logan-parser-lab.pages.dev/#ordertally) · [Estimate shipping weight](https://logan-parser-lab.pages.dev/#parcelfold) · [Review duplicate contacts](https://logan-parser-lab.pages.dev/#cardsift)
+
+[LotLens · Distinguish GS1 lot (10) from serial (21)](https://logan-parser-lab.pages.dev/#lotlens) · [BoxProof · Find duplicate ISO 6346 container IDs](https://logan-parser-lab.pages.dev/#boxproof) · [CueAudit · Check subtitle overlap and reading speed](https://logan-parser-lab.pages.dev/#cueaudit) · [DateFence · Find the first available Monday](https://logan-parser-lab.pages.dev/#datefence)
 
 [Try seven examples in Python and JavaScript](https://github.com/Luanpham1223/rapidapi-parser-examples) · No key needed for offline mode.
 
